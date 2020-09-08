@@ -1,0 +1,18 @@
+.puzzle-area {
+  position: relative;
+  text-align: center;
+  width: auto;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+.tag {
+  float: left;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  z-index: 1000;
+  background-color: #92ad40;
+  padding: 5px;
+  color: #ffffff;
+  font-weight: bold;
+}
