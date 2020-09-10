@@ -34,7 +34,7 @@
   background-color: none;
 }
 
-.first-win-container {
+.click-event-display {
   display: block;
   margin: auto;
   padding-top: 5%;
@@ -47,7 +47,7 @@
   text-align: center;
 }
 
-.first-win-container div {
+.click-event-display div {
   display: block;
   text-align: center;
   font-size: 35pt;
@@ -58,6 +58,58 @@
   margin: 0;
   position: sticky;
   padding-left: 40%;
+}
+
+#win-container {
+  display: block;
+  margin: auto;
+  width: 80%;
+  height: 100%;
+  text-align: center;
+}
+
+#congrats-message {
+  text-align: justify;
+  display: inline-block;
+  margin: auto;
+  width: 40%;
+  font-size: 38pt;
+}
+
+#laying-raclette {
+  display: inline-block;
+  margin: 0;
+  text-align: right;
+  width: 40%;
+}
+
+#binouze-bennet {
+  display: inline-block;
+  margin: 0;
+  text-align: left;
+  width: 30%;
+}
+
+#group-text {
+  display: inline-block;
+  margin: 0;
+  text-align: center;
+  width: 60%;
+  font-size: 22pt;
+}
+
+.text-one {
+  text-align: justify;
+  display: inline-block;
+  width: 40%;
+  margin: 0;
+}
+
+.text-two {
+  text-align: justify;
+  display: inline-block;
+  width: 40%;
+  margin: 0;
 }
 
 td {
